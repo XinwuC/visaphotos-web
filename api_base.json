@@ -1,4 +1,4 @@
 {
-  "api_base": "https://api.trycloudflare.com/tunnel": dial tcp: lookup api.trycloudflare.com/api",
-  "updated_at": "2026-12-01T12:03:18Z"
+  "api_base": "https://claire-facing-charming-brave.trycloudflare.com/api",
+  "updated_at": "2026-12-01T12:03:49Z"
 }
