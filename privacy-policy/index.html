@@ -33,7 +33,7 @@
   <h3>Web app</h3>
   <ul>
     <li><strong>Your uploaded photo</strong> and the <strong>files we generate from it</strong> (compliant photo, print sheet, watermarked previews). These are stored in a plain working folder on the server only so that your download links work. They are not placed in any database, not associated with a name, email address, or account, not used for anything else, and not shared with anyone. There is currently no automatic deletion schedule for these working files &mdash; they are unreachable by anything but the download link we hand to your browser session.</li>
-    <li><strong>Anonymous usage counters.</strong> We keep simple aggregate counts (page views, photos processed, unlocks purchased). No identifiers, no IP addresses, no device fingerprints. These numbers are used only by the developer to decide whether to keep the service running.</li>
+    <li><strong>Anonymous page-view counters.</strong> We use <a href="https://www.goatcounter.com/">GoatCounter</a>, a privacy-friendly counter, to keep simple aggregate counts of page views on the web pages. It stores no cookies, no IP addresses, and no device fingerprints; it is used only by the developer to understand which pages help people. (Photos processed and unlocks purchased are counted by our own server, also as plain aggregates with no identifiers.)</li>
     <li><strong>A device-scoped license key (freemium only).</strong> If you unlock clean (watermark-free) downloads, your browser generates a <em>random</em> device ID (stored in your browser&rsquo;s localStorage) and we issue a license token bound to that random ID. Neither the ID nor the token contains or encodes personal information. Delete the site data in your browser and both are gone; we cannot track you across devices or browsers, and we never try to.</li>
   </ul>
   <h3>Mobile app (when released)</h3>
@@ -50,13 +50,14 @@
     <tr><td>Cloudflare (tunnel)</td><td>Routes traffic to the web API</td><td>Your photo during a request; Cloudflare does not store client IP addresses on this configuration, and the API itself logs none</td></tr>
     <tr><td>Lightning Network (Bitcoin) + open BTC-rate APIs (mempool.space / blockstream.info)</td><td>Accepts the $3.99 unlock payment (web) and fetches the BTC/USD rate</td><td>Payment is self-custodial from your own wallet; the server only sees a payment hash, never your address history or identity</td></tr>
     <tr><td>Google AdMob</td><td>Serves ads in the free mobile app</td><td>App-interaction metadata as described above; see Google&rsquo;s privacy policy</td></tr>
+    <tr><td>GoatCounter</td><td>Anonymous page-view counting on the web pages</td><td>None: no cookies, no IP storage, no personal data; see <a href="https://www.goatcounter.com/">GoatCounter&rsquo;s privacy statement</a></td></tr>
   </table>
 
   <h2>3. What we never do</h2>
   <ul>
     <li>We never sell, rent, or share your data or your photos with anyone.</li>
     <li>We never store your name, email address, phone number, or any account data &mdash; there are no accounts.</li>
-    <li>We never show interstitial or disruptive ads, and we never pre-fill or track you cross-site (no third-party cookies, no analytics scripts, no fingerprinting).</li>
+    <li>We never show interstitial or disruptive ads, and we never track you cross-site (no third-party cookies, no ad trackers, no fingerprinting &mdash; the only third-party script on the web pages is the privacy-friendly GoatCounter page counter described above).</li>
     <li>We do not target children, and we do not knowingly collect data from anyone under 13.</li>
   </ul>
 
@@ -70,7 +71,7 @@
   <p>Email: <a href="mailto:xinwuc@agentmail.to">xinwuc@agentmail.to</a></p>
 
   <footer>
-    <p><a href="/">VisaPhotos &mdash; free online visa photo checker</a> &middot; <a href="/china-visa-photo/">China visa photo (33x48mm)</a> &middot; <a href="/us-visa-photo/">US visa photo (2x2&quot;)</a> &middot; <a href="/schengen-visa-photo/">Schengen visa photo (35x45mm)</a> &middot; <a href="/japan-visa-photo/">Japan visa photo (35x45mm)</a> &middot; <a href="/uk-visa-photo/">UK visa photo (35x45mm)</a> &middot; <a href="/canada-visa-photo/">Canada visa photo (50x70mm)</a> &middot; <a href="/india-visa-photo/">India visa photo (2x2&quot;)</a> &middot; <a href="/south-korea-visa-photo/">South Korea visa photo (35x45mm)</a> &middot; <a href="/uae-visa-photo/">UAE visa photo (43x55mm)</a> &middot; <a href="/id-photo/">Free ID photo generator</a> &middot; <a href="/passport-photo-size/">Passport photo sizes by country</a> &middot; <a href="/visa-photo/">Visa photo maker &amp; size guide</a> &middot; <a href="/how-to-take-passport-photo/">How to take a passport photo at home</a> &middot; <a href="/free-passport-photo/">Free passport photo maker</a> &middot; <a href="/print-photo-sheet/">Print a photo sheet at home</a></p>
+    <p><a href="/">VisaPhotos &mdash; free online visa photo checker</a> &middot; <a href="/china-visa-photo/">China visa photo (33x48mm)</a> &middot; <a href="/us-visa-photo/">US visa photo (2x2&quot;)</a> &middot; <a href="/schengen-visa-photo/">Schengen visa photo (35x45mm)</a> &middot; <a href="/japan-visa-photo/">Japan visa photo (35x45mm)</a> &middot; <a href="/uk-visa-photo/">UK visa photo (35x45mm)</a> &middot; <a href="/canada-visa-photo/">Canada visa photo (50x70mm)</a> &middot; <a href="/india-visa-photo/">India visa photo (2x2&quot;)</a> &middot; <a href="/south-korea-visa-photo/">South Korea visa photo (35x45mm)</a> &middot; <a href="/uae-visa-photo/">UAE visa photo (43x55mm)</a> &middot; <a href="/id-photo/">Free ID photo generator</a> &middot; <a href="/passport-photo-size/">Passport photo sizes by country</a> &middot; <a href="/visa-photo/">Visa photo maker &amp; size guide</a> &middot; <a href="/how-to-take-passport-photo/">How to take a passport photo at home</a> &middot; <a href="/free-passport-photo/">Free passport photo maker</a> &middot; <a href="/print-photo-sheet/">Print a photo sheet at home</a> &middot; <a href="/about/">About</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
     <p>VisaPhotos is a photo-checking utility, not a legal service. Requirements can vary by visa type, consulate, and time &mdash; always confirm with your visa office.</p>
   </footer>
 </main>
