@@ -138,8 +138,12 @@
     <loc>https://xinwuc.github.io/visaphotos-web/passport-vs-visa-photo/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
-</urlset>
   <url>
     <loc>https://xinwuc.github.io/visaphotos-web/free-passport-photo/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
+  <url>
+    <loc>https://xinwuc.github.io/visaphotos-web/passport-photo-validity/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+</urlset>
