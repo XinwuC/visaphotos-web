@@ -1,0 +1,17 @@
+{
+  "name": "VisaPhotos - Free Visa Photo Generator",
+  "short_name": "VisaPhotos",
+  "description": "AI-powered visa and passport photo generator. Upload a photo, pick a country, get a biometric-compliant visa photo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
