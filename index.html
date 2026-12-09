@@ -4,15 +4,89 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Upload any portrait photo and get a compliant visa or passport photo in about a minute: AI face detection, background removal, ICAO head alignment, and size presets for 25+ countries. Free to try; one-time $3.99 removes the watermark." />
-    <title>VisaPhotos ‒ Free Online Visa & Passport Photo Maker (AI, ICAO-compliant)</title>
+    <meta name="description" content="Free AI visa & passport photo generator. Upload any portrait photo, pick your country, get a biometric-compliant visa photo in ~1 minute. 60+ country presets, ICAO 9303 alignment, 300 DPI export, print sheets. No account, no install." />
+    <meta name="keywords" content="visa photo, passport photo, ID photo, biometric photo, visa photo generator, passport photo maker, free visa photo, ICAO 9303, 300 DPI, photo size by country" />
+    <meta name="author" content="VisaPhotos" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://xinwuc.github.io/visaphotos-web/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VisaPhotos - Free AI Visa & Passport Photo Generator" />
+    <meta property="og:description" content="Upload any portrait photo, pick your country, get a compliant visa photo in ~1 minute. 60+ country presets, ICAO alignment, 300 DPI. Free, no account." />
+    <meta property="og:site_name" content="VisaPhotos" />
+    <meta property="og:url" content="https://xinwuc.github.io/visaphotos-web/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VisaPhotos - Free AI Visa & Passport Photo Generator" />
+    <meta name="twitter:description" content="Upload any portrait photo, pick your country, get a compliant visa photo in ~1 minute. 60+ country presets, ICAO alignment, 300 DPI." />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#4F46E5" />
+
+    <!-- Structured data: WebApplication + FAQ for rich results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "VisaPhotos",
+          "url": "https://xinwuc.github.io/visaphotos-web/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Any (web browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free to use; optional one-time $3.99 watermark removal."
+          },
+          "description": "AI-powered visa and passport photo generator with ICAO 9303 compliance checks, 60+ country presets, 300 DPI export and print sheets."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I make a visa photo at home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload any clear portrait photo to VisaPhotos. The AI detects your face, replaces the background with the color your country requires, and biometrically aligns your head to the ICAO standard. Download a 300 DPI photo or a print sheet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is a free online visa photo accurate enough for a real application?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "VisaPhotos checks your photo against ICAO 9303 biometric rules (head height, eye level, top margin, tilt) and your selected country's exact size. A live compliance report tells you pass/fail per rule before you download."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does VisaPhotos store my photo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your photo is processed to generate the compliant crop and is not retained as a profile or gallery. No account is required."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <title>VisaPhotos - Free AI Visa & Passport Photo Generator (ICAO-compliant, 60+ countries)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/index-Cej1uyiS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-iG5cmzum.css" />
-  <script data-goatcounter="https://visa-photos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</head>
+    <!-- Analytics: GoatCounter (cookie-less, privacy-friendly). Custom funnel
+         events are fired from src/lib/analytics.ts via window.goatcounter. -->
+    <script data-goatcounter="https://visa-photos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script type="module" crossorigin src="./assets/index-BuDiAMMC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DdRJYbLa.css">
+  </head>
   <body>
     <div id="root"></div>
   </body>
