@@ -1,4 +1,5 @@
 {
-  "api_base": "https://interpretation-persons-time-appeals.trycloudflare.com/api",
-  "updated_at": "2026-12-10T16:55:43Z"
+  "api_base": "https://visaphotos-api.fly.dev",
+  "updated_at": "2026-12-10T21:21:46Z",
+  "note": "Permanent Fly.io deployment - do not rotate"
 }
