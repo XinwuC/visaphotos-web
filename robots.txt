@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xinwuc.github.io/visaphotos-web/sitemap.xml
+# Sitemap
+Sitemap: https://visaphotos.loca.lt/sitemap.xml
+
+# Disallow API endpoints
+Disallow: /api/
